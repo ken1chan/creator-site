@@ -7,14 +7,25 @@
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <nav>
-    <a href="/">Home</a> |
-    <a href="/about/">About</a> |
-    <a href="/calculators/">Calculators</a>
-  </nav>
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="brand">Creator Hub</div>
+      <nav class="tabs">
+        <a class="tab" data-tab href="/">Home</a>
+        <a class="tab" data-tab href="/about/">About</a>
+        <a class="tab" data-tab href="/calculators/">Calculators</a>
+      </nav>
+    </div>
+  </header>
 
-  <h1>Creator Hub</h1>
-  <p>If you can see this, GitHub → Cloudflare deploy is working.</p>
-  <p>Now you also have real multi-page navigation.</p>
+  <main class="container">
+    <div class="card">
+      <h1>Creator Hub</h1>
+      <p>If you can see this, GitHub → Cloudflare deploy is working.</p>
+      <p>Now you have real multi-page navigation with active tab highlighting.</p>
+    </div>
+  </main>
+
+  <script src="/app.js"></script>
 </body>
 </html>
